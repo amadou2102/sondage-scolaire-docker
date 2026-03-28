@@ -1,0 +1,7 @@
+
+vendor
+.git
+.env
+storage/*.key
+
+/bootstrap/cache/*
